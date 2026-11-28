@@ -23,11 +23,26 @@ Hi! I'm **Avelino Mico C. De Guzman III**, a BSIT student who enjoys exploring t
 - Handling operational tasks and helping address logistics-related challenges.
 - Learning how technology and digital solutions contribute to efficient business operations.
 
-### 🎓 Education
+## 🎓 Education
 
 **BS Information Technology**  
 New Era University  
 2025 - Present
+
+**Senior High School**  
+New Era University  
+Central Avenue, Quezon City  
+2017 - 2019
+
+**Secondary**  
+Lagro High School  
+Misa De Gallo, Lagro, Novaliches, Quezon City  
+2013 - 2017
+
+**Elementary**  
+Lagro Elementary School  
+Ascension Ave, Lagro Subd., Novaliches, Quezon City  
+2007 - 2013
 
 ### 📜 Certifications
 
