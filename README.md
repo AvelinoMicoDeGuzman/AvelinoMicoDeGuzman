@@ -1,12 +1,6 @@
 <h1 align="center">Hi there, I'm Avelino Mico C. De Guzman III! 👋</h1>
 
 <p align="center">
-  <img src="https://images.weserv.nl/?url=https://raw.githubusercontent.com/AvelinoMicoDeGuzman/AvelinoMicoDeGuzman/main/ProfilePicture.jpg&w=180&h=180&fit=cover&mask=circle" 
-       alt="Profile Picture" 
-       width="180">
-</p>
-
-<p align="center">
   BSIT Student | Solution Specialist | Aspiring Game Developer
 </p>
 
