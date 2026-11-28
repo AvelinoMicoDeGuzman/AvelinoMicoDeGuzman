@@ -1,7 +1,10 @@
 <h1 align="center">Hi there, I'm Avelino Mico C. De Guzman III! 👋</h1>
 
 <p align="center">
-  <img src="ProfilePicture.png" alt="Profile Picture" width="180">
+  <img src="ProfilePicture.jpg" 
+       alt="Profile Picture" 
+       width="180"
+       style="border-radius: 50 %;">
 </p>
 
 <p align="center">
